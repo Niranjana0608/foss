@@ -1,2 +1,2 @@
-intro
+read
 git introduction
