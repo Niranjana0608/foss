@@ -1,2 +1,2 @@
 git intro
-git introd
+git introduction
